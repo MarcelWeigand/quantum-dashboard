@@ -519,6 +519,16 @@
       "momentumScore": -84,
       "reasonScience": "Research news was positive, led by chip-based laser cooling, photonic computing and new sensing and detection results.",
       "reasonStock": "Quantum stocks were weak on Friday, with IonQ down 6.4%, Rigetti down 6.9% and the sector ETF down 1.8% after IonQ's leadership change."
+    },
+    "2026-11-21": {
+      "science": 69,
+      "stock": -63,
+      "nScience": 25,
+      "nStock": 30,
+      "headlineScore": -47,
+      "momentumScore": -100,
+      "reasonScience": "Research news was positive this week, led by error correction without measurement, Google's teamwork-game result and new quantum security work.",
+      "reasonStock": "Quantum stocks sold off sharply on Friday, with every tracked ticker lower except IBM and PSQL, and the sector ETF down 6.9%."
     }
   },
   "monthReasons": {
@@ -531,8 +541,8 @@
       "stock": "October has been choppy and mostly weak, with IonQ's $2 billion offering, repeated sharp sell-offs and a few rebounds, ending the month with another steep drop."
     },
     "2026-11": {
-      "science": "November science news has been steadily positive, with advances in linked processors, error correction, silicon components and now chip-based cooling and photonic hardware.",
-      "stock": "November has been volatile for quantum stocks, with early sell-offs, a rally on IonQ's results, and renewed weakness after Rigetti and D-Wave results and IonQ's leadership change."
+      "science": "November's research news has been steadily positive, with advances in linked processors, error correction, faster gates, photonics and chemistry simulations.",
+      "stock": "November has been volatile and mostly weak for quantum stocks: early sell-offs and a brief rally after IonQ's results gave way to losses after Rigetti and D-Wave's quarters and a sharp drop on Friday."
     }
   }
 }

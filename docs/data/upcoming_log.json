@@ -411,5 +411,11 @@
       "Completed the truncated latestFunding text for Naoris Quantum Protocol and the truncated expectedListing text for TuringQ, using the dates and wording already in their entries.",
       "No new companies added: Classiq and Quantum Art were only reported as exploring US listings, with no announcement or filing. Xanadu, IQM, Pasqal, Infleqtion, Horizon Quantum and Quantinuum are alread…"
     ]
+  },
+  {
+    "date": "2026-11-21",
+    "changes": [
+      "No changes: searches found no new filings, completed listings, or new quantum IPO/SPAC announcements; Naoris and TuringQ fields that were truncated in the input were restored to full text from contex…"
+    ]
   }
 ]

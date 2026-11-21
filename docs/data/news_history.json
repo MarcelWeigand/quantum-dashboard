@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "marketNews": [
-      {
-        "source": "TIKR.com",
-        "ticker": "QTUM",
-        "title": "IonQ Sinks 8%, D-Wave Down 7%, Rigetti Down 7% as Intel and Amazon Earnings Extend Tech Selloff - TIKR.com"
-      },
-      {
-        "source": "Investing.com",
-        "ticker": "RGTI",
-        "title": "Rigetti Computing stock hits 52-week low at $11.11 - Investing.com"
-      },
-      {
-        "source": "Investing.com",
-        "ticker": "QBTS",
-        "title": "D Wave Quantum stock hits 52-week low at $10.82 - Investing.com"
-      },
-      {
-        "source": "MarketBeat",
-        "ticker": "IONQ",
-        "title": "IonQ (NYSE:IONQ) Stock Falls 5.1% - Here's Why - MarketBeat"
-      },
-      {
-        "source": "Simply Wall St",
-        "ticker": "RGTI",
-        "title": "CHIPS Award And Earnings Watch Put Rigetti Stock In Focus - Simply Wall St"
-      }
-    ]
-  },
-  {
     "date": "2026-11-01",
     "marketNews": [
       {
@@ -416,6 +386,36 @@
         "source": "Data Center Dynamics",
         "ticker": "QTUM",
         "title": "Quantum earnings Q3 2026: D-Wave, IonQ, IQM, Quantinuum, Rigetti, and Xanadu publish third-quarter results alongside newly public Pasqal - Data Center Dynamics"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "marketNews": [
+      {
+        "source": "24/7 Wall St.",
+        "ticker": "IONQ",
+        "title": "IonQ Is Down 33% in a Month. What Will It Take to Get IONQ Stock Back to $30? - 24/7 Wall St."
+      },
+      {
+        "source": "Barron's",
+        "ticker": "RGTI",
+        "title": "Rigetti Computing CEO Says Focus on Quantum Milestones, Not Sales Numbers - Barron's"
+      },
+      {
+        "source": "TIKR.com",
+        "ticker": "QBTS",
+        "title": "D-Wave Quantum Just Hit a New 52-Week Low, Down 38% in a Month. Is the Selling Overdone? - TIKR.com"
+      },
+      {
+        "source": "Barchart.com",
+        "ticker": "INFQ",
+        "title": "IonQ, Hewlett Packard Enterprise, Everpure, Infleqtion, and Super Micro shares plummet, what you need to know - Barchart.com"
+      },
+      {
+        "source": "Traders Union",
+        "ticker": "QUBT",
+        "title": "Quantum Computing stock falls nearly 3% as operating losses and weak gross margin weigh on sentiment - Traders Union"
       }
     ]
   }
