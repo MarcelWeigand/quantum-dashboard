@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "marketNews": [
-      {
-        "source": "www.marketscreener.com",
-        "ticker": "RGTI",
-        "title": "B. Riley Adjusts Rigetti Computing Price Target to $25 From $35, Maintains Buy Rating - www.marketscreener.com"
-      },
-      {
-        "source": "Kalkine",
-        "ticker": "IONQ",
-        "title": "Archer Materials Limited (ASX:AXE) Partners With Global Quantum Leader IonQ to Advance Sovereign Australian Quantum Computing - Kalkine"
-      },
-      {
-        "source": "ad-hoc-news.de",
-        "ticker": "IONQ",
-        "title": "IonQ's Friday Dip Was Market Weather — the Real Catalysts Are a $7.5 Million Air Force Check and a - ad-hoc-news.de"
-      },
-      {
-        "source": "GlobeNewswire",
-        "ticker": "QBTS",
-        "title": "INVESTOR NOTICE: D-Wave Quantum Inc. Investors with - GlobeNewswire"
-      },
-      {
-        "source": "ad-hoc-news.de",
-        "ticker": "IONQ",
-        "title": "IonQ's Friday Slump Traces Back to AI Spending Fears, While Rome Project Enters Phase Two - ad-hoc-news.de"
-      }
-    ]
-  },
-  {
     "date": "2026-11-03",
     "marketNews": [
       {
@@ -416,6 +386,36 @@
         "source": "PR Newswire",
         "ticker": "QBTS",
         "title": "D-Wave Quantum Inc. (QBTS) Investors with Substantial Losses Have Opportunity to Lead Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP - PR Newswire"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "marketNews": [
+      {
+        "source": "CNBC",
+        "ticker": "IONQ",
+        "title": "NSA urging faster encryption upgrades has been predictable, says IonQ CEO Niccolo de Masi - CNBC"
+      },
+      {
+        "source": "Crypto Briefing",
+        "ticker": "IONQ",
+        "title": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505M–$515M - Crypto Briefing"
+      },
+      {
+        "source": "CNBC",
+        "ticker": "RGTI",
+        "title": "Rigetti Computing CEO Subodh Kulkarni on quantum computing and encryption risks - CNBC"
+      },
+      {
+        "source": "IonQ",
+        "ticker": "IONQ",
+        "title": "IonQ & C-DAC Sign MoU to Expand Quantum Access via Qniverse - IonQ"
+      },
+      {
+        "source": "24/7 Wall St.",
+        "ticker": "QBTS",
+        "title": "Sell D-Wave Quantum Near $11.50 Before This Spending Gap Catches Up - 24/7 Wall St."
       }
     ]
   }

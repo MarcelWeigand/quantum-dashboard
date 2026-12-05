@@ -539,6 +539,16 @@
       "momentumScore": -62,
       "reasonScience": "Research news was positive this week, led by a 123-qubit entangled atom network and new software and verification results.",
       "reasonStock": "Quantum stocks rebounded on the last trading day, with every tracked ticker higher and IonQ, Rigetti and D-Wave all up, though some names are still well below where they were a month ago."
+    },
+    "2026-12-05": {
+      "science": 70,
+      "stock": 1,
+      "nScience": 25,
+      "nStock": 30,
+      "headlineScore": 14,
+      "momentumScore": -29,
+      "reasonScience": "Steady progress this week, with advances in quantum networking, error correction and sensing.",
+      "reasonStock": "A broad sell-off on Dec 4 hit every tracked quantum stock, with double-digit drops for most pure plays."
     }
   },
   "monthReasons": {
@@ -553,6 +563,10 @@
     "2026-11": {
       "science": "November's science news has been steadily positive, from linked processors, faster gates and error correction to this week's 123-qubit entangled network and new security work.",
       "stock": "November has been volatile: early sell-offs, a rally on IonQ's results, weakness after Rigetti and D-Wave earnings and a sharp drop last week, followed by a broad bounce on Friday."
+    },
+    "2026-12": {
+      "science": "December so far brings steady lab progress in networking, error correction and sensing, plus growing attention on post-quantum security.",
+      "stock": "December opened with a sharp Dec 4 sell-off across quantum stocks despite upbeat IonQ business news."
     }
   }
 }

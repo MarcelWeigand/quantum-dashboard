@@ -417,5 +417,16 @@
     "changes": [
       "No changes: searches found no new filings, completed listings, or new quantum IPO/SPAC announcements; Naoris and TuringQ fields that were truncated in the input were restored to full text from contex…"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "changes": [
+      "Added Quantisimo: SPAC merger with GigCapital8 (ticker QSMO planned), ~$666.1M pro forma value; terms from secondary sources, so verify against the SEC filing",
+      "Completed the TuringQ expectedListing text, which had been truncated",
+      "Completed the Naoris latestFunding text, which had been truncated",
+      "No other changes: EigenQ, Terra Quantum, SeeQC, Naoris, TuringQ, KQC and PsiQuantum had no newer reliable news; the SVAQ S-4 is not yet effective and no F-4 or SeeQC IPO pricing was found",
+      "Not added: Quantum Art and Classiq, since they are only reported to be in SPAC talks and nothing is signed or filed",
+      "Not added: Pasqal, which completed its SPAC listing on August 28, 2026 as PSQL and is already tracked as a listed stock"
+    ]
   }
 ]
