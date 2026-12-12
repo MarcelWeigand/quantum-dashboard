@@ -428,5 +428,13 @@
       "Not added: Quantum Art and Classiq, since they are only reported to be in SPAC talks and nothing is signed or filed",
       "Not added: Pasqal, which completed its SPAC listing on August 28, 2026 as PSQL and is already tracked as a listed stock"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "changes": [
+      "EigenQ: SEC declared the Form S-4 effective (Dec 4, 2026) and SVAQ set a Dec 23 shareholder meeting. I updated the status and source.",
+      "Naoris Quantum Protocol and TuringQ: restored the truncated latestFunding and expectedListing text with no change in substance.",
+      "No other updates found, so I left the other entries unchanged. I found no new companies to add; Pasqal is already tracked as listed."
+    ]
   }
 ]

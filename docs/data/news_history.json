@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "marketNews": [
-      {
-        "source": "TradingView",
-        "ticker": "QTUM",
-        "title": "Quantum Stocks Plunge in October: Can Q3 Earnings Halt the Slide? - TradingView"
-      },
-      {
-        "source": "TradingView",
-        "ticker": "RGTI",
-        "title": "B. Riley Securities maintains Rigetti Computing at Buy, lowers price target to $25 from $35 - TradingView"
-      },
-      {
-        "source": "ForkLog",
-        "ticker": "IONQ",
-        "title": "South Korea to Integrate National Supercomputer with IonQ Quantum System - ForkLog"
-      },
-      {
-        "source": "PR Newswire",
-        "ticker": "QBTS",
-        "title": "D-Wave Quantum Inc. (QBTS) Securities Fraud Class Action Lawsuit Filed; December 15, 2026, Lead Plaintiff Deadline - Kessler Topaz Meltzer & Check, LLP - PR Newswire"
-      },
-      {
-        "source": "ad-hoc-news.de",
-        "ticker": "IONQ",
-        "title": "IonQ's B. Riley Cut and a $7.5 Million Air Force Check: What Actually Matters Before November 5 - ad-hoc-news.de"
-      }
-    ]
-  },
-  {
     "date": "2026-11-04",
     "marketNews": [
       {
@@ -416,6 +386,36 @@
         "source": "24/7 Wall St.",
         "ticker": "QBTS",
         "title": "Sell D-Wave Quantum Near $11.50 Before This Spending Gap Catches Up - 24/7 Wall St."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "marketNews": [
+      {
+        "source": "24/7 Wall St.",
+        "ticker": "IONQ",
+        "title": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream - 24/7 Wall St."
+      },
+      {
+        "source": "The Quantum Insider",
+        "ticker": "IONQ",
+        "title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration - The Quantum Insider"
+      },
+      {
+        "source": "TIKR.com",
+        "ticker": "IBM",
+        "title": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note - TIKR.com"
+      },
+      {
+        "source": "Times Argus",
+        "ticker": "QBTS",
+        "title": "D-Wave Quantum Deadline: QBTS Investors Have Opportunity to Lead D-Wave Quantum Inc. Securities Fraud Lawsuit - Times Argus"
+      },
+      {
+        "source": "TIKR.com",
+        "ticker": "RGTI",
+        "title": "Rigetti Needs About $9 Million in Three Weeks. One Indian Customer Decides Its 2026 - TIKR.com"
       }
     ]
   }

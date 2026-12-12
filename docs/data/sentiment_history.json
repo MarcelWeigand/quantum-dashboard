@@ -549,6 +549,16 @@
       "momentumScore": -29,
       "reasonScience": "Steady progress this week, with advances in quantum networking, error correction and sensing.",
       "reasonStock": "A broad sell-off on Dec 4 hit every tracked quantum stock, with double-digit drops for most pure plays."
+    },
+    "2026-12-12": {
+      "science": 91,
+      "stock": -12,
+      "nScience": 25,
+      "nStock": 30,
+      "headlineScore": 0,
+      "momentumScore": -41,
+      "reasonScience": "A steady week of progress across networking, error correction and sensing, with no setbacks.",
+      "reasonStock": "Most tracked quantum stocks fell again on Friday, led by D-Wave and IonQ, though a few smaller names rose."
     }
   },
   "monthReasons": {
@@ -565,8 +575,8 @@
       "stock": "November has been volatile: early sell-offs, a rally on IonQ's results, weakness after Rigetti and D-Wave earnings and a sharp drop last week, followed by a broad bounce on Friday."
     },
     "2026-12": {
-      "science": "December so far brings steady lab progress in networking, error correction and sensing, plus growing attention on post-quantum security.",
-      "stock": "December opened with a sharp Dec 4 sell-off across quantum stocks despite upbeat IonQ business news."
+      "science": "December has brought steady progress in networking, error correction and sensing, and this week added linked-processor modelling and memory and network advances.",
+      "stock": "After the broad sell-off on Dec 4, quantum stocks have stayed weak, and IonQ is down about 17% over the past week."
     }
   }
 }
