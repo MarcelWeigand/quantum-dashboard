@@ -1,95 +1,95 @@
 {
-  "weekEnding": "2026-12-11",
-  "generatedAt": "2026-12-12T16:38:36+00:00",
+  "weekEnding": "2026-12-18",
+  "generatedAt": "2026-12-19T07:33:31+00:00",
   "summary": {
-    "headline": "Quantum stocks sell off hard: QTUM falls 7.9% as small caps like ARQQ, BTQ and QBTS plunge while IBM holds flat.",
-    "body": "Quantum names fell sharply across the board this week, with the QTUM ETF down 7.9% and GOOGL down 7.8%, while IBM was roughly flat at +0.2%. ARQQ (-37.7%) and BTQ (-34.1%) were the biggest decliners, followed by QNC (-21.7%) and QBTS (-18.8%). IonQ fell 16.3% despite a new Canaccord Buy rating, and D-Wave drew securities-fraud lawsuit notices. Rigetti (-14.6%) faced attention over its near-term funding needs."
+    "headline": "Quantum stocks rebound sharply from multi-year lows, with the QTUM ETF up 9.7% as the sector rallies alongside tech.",
+    "body": "Barron's and Benzinga described a sudden rebound after a rough patch, with Rigetti rallying from a multi-year low (+23.9%) and IonQ up 22.3% after JPMorgan set a post-quantum encryption target. D-Wave gained 12.8% after AT&T signed an agreement to expand its use of D-Wave technology. Standouts were IQMX (+68.3%), PSQL (+66.1%) and XNDU (+50.6%), while BTQ fell 36.1% and LAES slipped 3.8%."
   },
   "movers": [
     {
       "sym": "QTUM",
       "name": "Defiance Quantum ETF",
-      "weekChgPct": -7.9
+      "weekChgPct": 9.7
     },
     {
       "sym": "IONQ",
       "name": "IonQ",
-      "weekChgPct": -16.3
+      "weekChgPct": 22.3
     },
     {
       "sym": "RGTI",
       "name": "Rigetti",
-      "weekChgPct": -14.6
+      "weekChgPct": 23.9
     },
     {
       "sym": "QBTS",
       "name": "D-Wave",
-      "weekChgPct": -18.8
+      "weekChgPct": 12.8
     },
     {
       "sym": "QUBT",
       "name": "Quantum Computing Inc.",
-      "weekChgPct": -12.1
+      "weekChgPct": 12.0
     },
     {
       "sym": "IBM",
       "name": "IBM",
-      "weekChgPct": 0.2
+      "weekChgPct": -0.6
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "weekChgPct": -7.8
+      "weekChgPct": 3.9
     },
     {
       "sym": "QNC",
       "name": "Quantum eMotion",
-      "weekChgPct": -21.7
+      "weekChgPct": 18.4
     },
     {
       "sym": "LAES",
       "name": "SEALSQ",
-      "weekChgPct": -4.5
+      "weekChgPct": -3.8
     },
     {
       "sym": "ARQQ",
       "name": "Arqit",
-      "weekChgPct": -37.7
+      "weekChgPct": 23.6
     },
     {
       "sym": "BTQ",
       "name": "BTQ Technologies",
-      "weekChgPct": -34.1
+      "weekChgPct": -36.1
     },
     {
       "sym": "QNT",
       "name": "Quantinuum",
-      "weekChgPct": -9.8
+      "weekChgPct": 30.8
     },
     {
       "sym": "XNDU",
       "name": "Xanadu",
-      "weekChgPct": -18.7
+      "weekChgPct": 50.6
     },
     {
       "sym": "INFQ",
       "name": "Infleqtion",
-      "weekChgPct": -16.6
+      "weekChgPct": 22.0
     },
     {
       "sym": "HQ",
       "name": "Horizon Quantum",
-      "weekChgPct": -19.1
+      "weekChgPct": 10.6
     },
     {
       "sym": "PSQL",
       "name": "Pasqal",
-      "weekChgPct": -5.7
+      "weekChgPct": 66.1
     },
     {
       "sym": "IQMX",
       "name": "IQM Quantum Computers",
-      "weekChgPct": 1.5
+      "weekChgPct": 68.3
     }
   ],
   "warnings": []
