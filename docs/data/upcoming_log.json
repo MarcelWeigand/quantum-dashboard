@@ -436,5 +436,16 @@
       "Naoris Quantum Protocol and TuringQ: restored the truncated latestFunding and expectedListing text with no change in substance.",
       "No other updates found, so I left the other entries unchanged. I found no new companies to add; Pasqal is already tracked as listed."
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "changes": [
+      "EigenQ: updated status. The S-4 was declared effective December 3, 2026, and the SVAQ shareholder vote is set for December 23, 2026. It is not yet listed, so the route stays SPAC merger.",
+      "Terra Quantum: added the planned Nasdaq ticker \"TQ\" and noted that no F-4 effectiveness or closing date was confirmed. Source changed to the company press release.",
+      "Quantisimo: expected listing changed from TBD to Q1 2027, per one report.",
+      "Naoris and TuringQ: completed the fields that were truncated in the old list; their content is otherwise unchanged.",
+      "PsiQuantum, SeeQC, KQC Quantum: no new news found, entries unchanged.",
+      "No new quantum companies were found announcing or filing to go public. Xanadu, Pasqal and IQM turned up in search results, but Pasqal (PSQL) and IQM (IQMX) are already tracked as listed, and I couldn…"
+    ]
   }
 ]

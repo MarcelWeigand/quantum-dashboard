@@ -1,17 +1,12 @@
 {
-  "generatedAt": "2026-12-12T16:38:36+00:00",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-19T05:54:37+00:00",
+  "date": "2026-12-19",
   "etf": {
     "sym": "QTUM",
     "name": "Defiance Quantum ETF",
-    "price": 122.82,
-    "chgPct": 0.52,
+    "price": 134.0,
+    "chgPct": 1.95,
     "series": [
-      133.83,
-      130.68,
-      132.18,
-      130.55,
-      119.3,
       123.37,
       130.72,
       130.08,
@@ -36,9 +31,14 @@
       125.86,
       127.78,
       122.19,
-      122.82
+      122.82,
+      121.01,
+      121.4,
+      124.76,
+      131.44,
+      134.0
     ],
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-18",
     "stale": false
   },
   "stocks": [
@@ -57,14 +57,9 @@
         "sec",
         "sen"
       ],
-      "price": 29.0,
-      "chgPct": -3.4,
+      "price": 36.72,
+      "chgPct": 11.1,
       "series": [
-        30.04,
-        28.17,
-        29.99,
-        29.54,
-        26.43,
         32.62,
         35.34,
         34.99,
@@ -89,9 +84,14 @@
         31.05,
         32.17,
         30.02,
-        29.0
+        29.0,
+        28.4,
+        29.76,
+        29.97,
+        33.05,
+        36.72
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -106,14 +106,9 @@
         "ec",
         "sw"
       ],
-      "price": 10.27,
-      "chgPct": -3.66,
+      "price": 13.21,
+      "chgPct": 17.42,
       "series": [
-        11.25,
-        10.67,
-        11.09,
-        11.21,
-        9.85,
         11.75,
         12.98,
         12.15,
@@ -138,9 +133,14 @@
         10.94,
         11.3,
         10.66,
-        10.27
+        10.27,
+        9.98,
+        10.69,
+        10.42,
+        11.25,
+        13.21
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -154,14 +154,9 @@
       "part": [
         "sw"
       ],
-      "price": 8.64,
-      "chgPct": -6.49,
+      "price": 10.42,
+      "chgPct": 11.8,
       "series": [
-        10.65,
-        10.09,
-        10.37,
-        10.38,
-        9.05,
         10.68,
         11.47,
         10.48,
@@ -186,9 +181,14 @@
         9.72,
         9.97,
         9.24,
-        8.64
+        8.64,
+        8.62,
+        8.77,
+        8.69,
+        9.32,
+        10.42
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -203,14 +203,9 @@
         "hw",
         "sen"
       ],
-      "price": 5.46,
-      "chgPct": -1.09,
+      "price": 6.18,
+      "chgPct": 9.77,
       "series": [
-        6.6,
-        6.33,
-        6.43,
-        6.43,
-        5.63,
         6.33,
         6.86,
         6.3,
@@ -235,9 +230,14 @@
         5.49,
         5.87,
         5.52,
-        5.46
+        5.46,
+        5.28,
+        5.2,
+        5.05,
+        5.63,
+        6.18
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -253,14 +253,9 @@
       "part": [
         "nw"
       ],
-      "price": 275.3,
-      "chgPct": -1.11,
+      "price": 276.58,
+      "chgPct": 2.13,
       "series": [
-        257.81,
-        252.51,
-        250.04,
-        254.32,
-        247.11,
         245.0,
         246.11,
         244.53,
@@ -285,9 +280,14 @@
         286.19,
         283.59,
         278.38,
-        275.3
+        275.3,
+        270.75,
+        265.64,
+        267.77,
+        270.82,
+        276.58
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -302,14 +302,9 @@
       "part": [
         "sw"
       ],
-      "price": 268.85,
-      "chgPct": -1.15,
+      "price": 282.49,
+      "chgPct": 0.92,
       "series": [
-        279.84,
-        278.99,
-        280.03,
-        288.93,
-        282.57,
         284.78,
         288.15,
         287.38,
@@ -334,9 +329,14 @@
         284.55,
         282.54,
         271.98,
-        268.85
+        268.85,
+        266.59,
+        262.57,
+        266.0,
+        279.92,
+        282.49
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -348,14 +348,9 @@
         "sec"
       ],
       "part": [],
-      "price": 1.48,
-      "chgPct": 0.68,
+      "price": 1.74,
+      "chgPct": -4.92,
       "series": [
-        1.0,
-        0.96,
-        0.97,
-        1.04,
-        0.86,
         0.86,
         0.88,
         0.98,
@@ -380,9 +375,14 @@
         1.5,
         1.49,
         1.47,
-        1.48
+        1.48,
+        1.71,
+        1.65,
+        1.74,
+        1.83,
+        1.74
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -396,14 +396,9 @@
       "part": [
         "en"
       ],
-      "price": 3.37,
-      "chgPct": -0.59,
+      "price": 3.26,
+      "chgPct": 12.41,
       "series": [
-        1.47,
-        1.36,
-        1.37,
-        1.43,
-        1.23,
         1.32,
         1.45,
         1.42,
@@ -428,9 +423,14 @@
         2.93,
         3.06,
         3.39,
-        3.37
+        3.37,
+        3.97,
+        4.0,
+        3.0,
+        2.9,
+        3.26
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -443,14 +443,9 @@
         "sw"
       ],
       "part": [],
-      "price": 16.23,
-      "chgPct": -5.31,
+      "price": 21.18,
+      "chgPct": 25.55,
       "series": [
-        15.73,
-        14.25,
-        15.0,
-        13.87,
-        12.28,
         15.96,
         16.86,
         15.74,
@@ -475,9 +470,14 @@
         18.42,
         18.08,
         17.14,
-        16.23
+        16.23,
+        15.31,
+        15.75,
+        13.97,
+        16.87,
+        21.18
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -491,14 +491,9 @@
       "part": [
         "sw"
       ],
-      "price": 1.91,
-      "chgPct": -13.01,
+      "price": 1.4,
+      "chgPct": 1.45,
       "series": [
-        1.98,
-        1.93,
-        1.92,
-        1.94,
-        1.67,
         1.86,
         1.88,
         1.77,
@@ -523,9 +518,14 @@
         2.12,
         2.17,
         2.19,
-        1.91
+        1.91,
+        1.36,
+        1.38,
+        1.3,
+        1.38,
+        1.4
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -539,14 +539,9 @@
         "sw"
       ],
       "part": [],
-      "price": 50.62,
-      "chgPct": -2.18,
+      "price": 67.7,
+      "chgPct": 16.24,
       "series": [
-        33.6,
-        30.95,
-        32.57,
-        32.75,
-        29.82,
         37.57,
         40.04,
         43.0,
@@ -571,9 +566,14 @@
         51.96,
         54.97,
         51.75,
-        50.62
+        50.62,
+        50.79,
+        54.4,
+        54.01,
+        58.24,
+        67.7
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -588,14 +588,9 @@
       "part": [
         "ec"
       ],
-      "price": 2.44,
-      "chgPct": -1.01,
+      "price": 3.72,
+      "chgPct": 10.71,
       "series": [
-        2.89,
-        2.6,
-        2.69,
-        2.62,
-        2.38,
         2.67,
         2.88,
         2.78,
@@ -620,9 +615,14 @@
         2.33,
         2.42,
         2.47,
-        2.44
+        2.44,
+        2.62,
+        3.08,
+        3.12,
+        3.36,
+        3.72
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -637,14 +637,9 @@
       "part": [
         "sw"
       ],
-      "price": 8.42,
-      "chgPct": -1.64,
+      "price": 10.44,
+      "chgPct": 4.92,
       "series": [
-        8.88,
-        8.15,
-        8.44,
-        8.56,
-        7.44,
         8.89,
         9.66,
         9.35,
@@ -669,9 +664,14 @@
         8.86,
         9.07,
         8.56,
-        8.42
+        8.42,
+        8.48,
+        9.1,
+        8.74,
+        9.95,
+        10.44
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -683,14 +683,9 @@
         "sw"
       ],
       "part": [],
-      "price": 9.68,
-      "chgPct": 6.02,
+      "price": 10.1,
+      "chgPct": 1.71,
       "series": [
-        14.04,
-        13.44,
-        13.48,
-        12.88,
-        10.5,
         11.44,
         13.81,
         12.59,
@@ -715,9 +710,14 @@
         9.75,
         9.8,
         9.13,
-        9.68
+        9.68,
+        8.97,
+        9.4,
+        9.1,
+        9.93,
+        10.1
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -731,14 +731,9 @@
       "part": [
         "sw"
       ],
-      "price": 4.81,
-      "chgPct": 7.85,
+      "price": 7.41,
+      "chgPct": 5.86,
       "series": [
-        5.23,
-        5.26,
-        5.33,
-        5.04,
-        4.11,
         4.35,
         4.42,
         4.46,
@@ -763,9 +758,14 @@
         4.28,
         4.8,
         4.46,
-        4.81
+        4.81,
+        6.24,
+        6.52,
+        6.77,
+        7.0,
+        7.41
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     },
     {
@@ -777,14 +777,9 @@
         "hw"
       ],
       "part": [],
-      "price": 9.36,
-      "chgPct": 9.47,
+      "price": 14.39,
+      "chgPct": 7.15,
       "series": [
-        8.58,
-        8.33,
-        8.48,
-        8.8,
-        7.51,
         7.85,
         8.31,
         7.64,
@@ -809,99 +804,104 @@
         8.72,
         8.76,
         8.55,
-        9.36
+        9.36,
+        11.25,
+        12.3,
+        12.84,
+        13.43,
+        14.39
       ],
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-18",
       "stale": false
     }
   ],
   "brief": {
-    "headline": "Quantum stocks slid again as IonQ and D-Wave fell, while labs reported progress on linking quantum processors and on error correction.",
-    "summary": "IonQ fell 3.4% on Friday and is down about 17% on the week, even with a new analyst Buy rating. In the lab, IonQ researchers modelled how 19 linked processors could match one large machine, a route to bigger systems."
+    "headline": "Quantum stocks rebounded sharply on Friday, Dec 18, while labs reported progress on silicon qubits, linked quantum machines and RSA-breaking estimates.",
+    "summary": "Quantum stocks bounced on Dec 18, led by Rigetti and IonQ, with reports of a JPMorgan post-quantum encryption push. Alice & Bob's lower qubit estimate for breaking RSA-2048 shows why that push matters."
   },
   "marketNews": [
     {
-      "source": "24/7 Wall St.",
-      "published": "2026-12-11T20:06+00:00",
-      "ticker": "IONQ",
-      "title": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream - 24/7 Wall St.",
-      "summary": "IonQ fell about 4% on Friday and is down about 17% over the week, despite a new Buy rating from Canaccord.",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdHMwSTI1bGFxcTFKZDB6X3JUbFhacllIM3Z4a3ZlTnR3X3VvSE5mZzh2T3JZOXdiZ3cyRU5xUGhnbURvSGpjNl92b1pXejRTQ0lHd2w0X3FOR284M1h5LVBrZXEtSnN0Mm5IQmM1UmUyQW9tSkZrd0dpMDFKdzBfNUpxM01hZEVQaHVycm9YMi1mUXpwaUJJN1kxUy1MdU1vQVpHeGVNLW5fcElnaDZ5SjAxZVl0Y29xWlFEWG5YUy02TFJRaUs3VTF1VS1rdTVvajF0M2Uxem0tekcyalQ1NWRSZnhMUGQyN3VWZUZYVkhFUWl4?oc=5"
+      "source": "Barron's",
+      "published": "2026-12-18T22:54+00:00",
+      "ticker": "QTUM",
+      "title": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch - Barron's",
+      "summary": "Quantum shares rebounded together after a rough patch, and the sector ETF rose 1.9% on Friday.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzRqSmtQLU1oQjFkVHhsb0lXbndFSlExQXR6Y0hHcml4Wk96Z2lzZGpfRWhEWnJMVWlOZXBoUDk1Y1htYWtUdUYtRUo5eU4yTkxlVURDcHNtV09QdFZuZEV6SjBqYUJXc09JV3JNUmdYUVlqMmtQeDBPLUp5SzVEd3J4OE1TUQ?oc=5"
     },
     {
-      "source": "The Quantum Insider",
-      "published": "2026-12-11T11:21+00:00",
-      "ticker": "IONQ",
-      "title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration - The Quantum Insider",
-      "summary": "A new agreement with Honeywell Aerospace extends quantum navigation work for aircraft without GPS, adding a defence and aviation use case.",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3dHSXhnMXdwM2ZPYi0yMDUtT3lsal9jNWFlVUdyM082M1dTaUFJNFUtRGJ1RDh5YVFoZW5aWW1xZHlJaTBWQk1RVHMzeHhmRWZ1NXU0VUd6eFVzcDAxUWRTd2Y3clpNbXBCR09TZ01UWXNKSzlqUWtqVnJETUp3MXhRTERyZlo2U25Wam1JbElMYmd0QmZ3UHlpVXhYMThk?oc=5"
-    },
-    {
-      "source": "TIKR.com",
-      "published": "2026-12-11T21:22+00:00",
-      "ticker": "IBM",
-      "title": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note - TIKR.com",
-      "summary": "IBM's CEO called $30 billion of annual quantum revenue likely conservative, which raises the competitive bar for smaller quantum firms.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ08wTXZLS1hiTUdxdE5BZEpwa2FKcmF0YmpvUXpIN0tjZ0FKQ19yRG1kdlc2U1oxZFJEb1NmMFJMemM4c0VGWERqZU9wS3g2Wm1LYWJiMnotMms2TVBQVG0zWmlZX3NqVlJIYUt5dXVIbHF5UXQtSUFiYWJLaXNFOVllWEo5RW5XWkV1ZUtNQWJvZWtHS1o5N0lTSzFmRFhvVFNKM3p3VmtTdGkzUnE5enpUam8zRGlaMnkwVUNTNWc0Q0NaTHU5azF5enZNdw?oc=5"
-    },
-    {
-      "source": "Times Argus",
-      "published": "2026-12-11T21:07+00:00",
+      "source": "D‑Wave Quantum",
+      "published": "2026-12-18T22:51+00:00",
       "ticker": "QBTS",
-      "title": "D-Wave Quantum Deadline: QBTS Investors Have Opportunity to Lead D-Wave Quantum Inc. Securities Fraud Lawsuit - Times Argus",
-      "summary": "Notices inviting D-Wave investors to lead a securities fraud lawsuit add legal uncertainty to a stock that fell 6.5% on Friday.",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMWVxQ0k1YzdxNEhFSi11bWZVTFRYSVZBelgtSUtyYkJxamNaSTRQd21Yb09aTk5mOG83c3FnTHBzNEp2LWN0MHBaU196QUtmUDFIV19hSFpXbXBjNFRiOXJEVHk2dUVzSDRNNTFnYUg3Y0hsZXhCOWJ4TjdpbUZ0Rl9mdXNwcmF4RDlBRTh0Y04yYkpXU05neGV2LThSWUFWeXJ5c2ZMVDVVR1ptb3JmRmVNV2lhYmsyVGlkQ09nNW1DaEZVNFhJaWJ3bElFRmc5NkwtT1lkWG5ISjlLaExoUEVNZEhjcERtaWYzSTkyUGh2YnU1bmxoaVVjWDd1bUp0TkZMYVRiT3VtYV9mVFh4Q292aUl6WnFuZm9jeDhTZEg5bnRuZnBkZw?oc=5"
+      "title": "AT&T Signs Agreement to Expand Use of D-Wave's Quantum Computing Technology Across Network Operations - D‑Wave Quantum",
+      "summary": "An AT&T agreement to expand its use of D-Wave's technology across network operations backed a 11.8% jump on Friday.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWJlMGdjYXhhWDNOUFZLNUJSYXFSUnE1T2Y2VS1PVVFkVGV6WmZLN1dGR2JUTzJCTmxOU055M2RrU25mRGs0aVl0ZTN1cktzV2xCQUQtcWY1cTB5ZFVWamk2UDlqeElDM0FrakVTYV9BMVNxMThKZmFESTRxZ25hVzZ2UzhqYmNZZURZamNVM3Z3Q2lmUngzc1ZESkMxeG81ckhmZy1RYmlOcm1mLWc?oc=5"
     },
     {
-      "source": "TIKR.com",
-      "published": "2026-12-11T17:07+00:00",
+      "source": "Crypto Briefing",
+      "published": "2026-12-18T21:23+00:00",
+      "ticker": "IONQ",
+      "title": "IonQ stock jumps about 11% after JPMorgan sets post-quantum encryption target - Crypto Briefing",
+      "summary": "IonQ rose about 11% after JPMorgan set a post-quantum encryption target, which points to demand for quantum-safe security.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON0U1MU16Sk1jRXFiQ2lfOXFrS0RmZnp4U0E2NjhrT2E4aEZRblNUdlo2Q19PY1RIZjRPRjZRbWF0VU92UDlsUVZQTHBRWWZ0M19qZjBSeHhIQ3hDT2hUYkxwVGMwUEJ4NXB2RVREYnJkTnNyN3c0Q3dEaDdGM2czbjZrSQ?oc=5"
+    },
+    {
+      "source": "Benzinga",
+      "published": "2026-12-18T15:59+00:00",
       "ticker": "RGTI",
-      "title": "Rigetti Needs About $9 Million in Three Weeks. One Indian Customer Decides Its 2026 - TIKR.com",
-      "summary": "Rigetti needs about $9 million in the next three weeks, and its outcome depends heavily on one Indian customer.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTZnNTgtRng1NEQzejJzclBVNF9ZU0NPd1hkaHBJMnBteVlUSTRhM3JLWDdTeEpvb3dUcVhMMHNkUjg5aWxhQlpaUXNLV3NqNWtFWWZpR0w2TFQ0MVgwSkZ0OGxjcXFsX3Z4aDJvWDF5NTJiWHJDOVVEelhlN1BqdzZFR202VU92LXdtR2JEa2xTRkJnMkNOdEQzTmd4Q1FwTWk3RjZaLWd4Skk?oc=5"
+      "title": "Rigetti Stock Rallies From Multi-Year Low As Quantum Computing Stocks Jump - Benzinga",
+      "summary": "Rigetti rallied from a multi-year low along with its peers, gaining 17.4% on Friday.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3RZOFpibjFzVjQydENHTDEzSEJ2WmMxM19ybUNpdUFYUlZULUVUQWV4azJtOFZZLVVTNHRhRGdZQm05NVBmc2tGTVJUWkExQ2JPdlpoZXpjcElMc2thQ0NoVjJyNDR1SnFPU24yVi1ZbTNfd3pKUElkbU1pMU5Wd0ViYzhkdjhZN1RTbDFVNTFFRFpRV1Ruc0tqaWVHeC15Y2prRWJ2R3dBSnlxZTlUUVJ1RnUtX2wxa1NZWEh0OTZral9DeENTbHNDTk8zbGx1?oc=5"
+    },
+    {
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T19:41+00:00",
+      "ticker": "QNT",
+      "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech - Yahoo Finance",
+      "summary": "Quantinuum was reported up 14% as quantum stocks rallied alongside broader tech, and our price data shows QNT up 16.2% on Friday.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmFEMTlPMWVnTlpJajdZMlhiNDdCMHN5d1RHVFBENFdDTVUzZGMzelY4alNmdWE2NG9aOEc1cmlncVNjN0VTcUFsQnhUTlNTay1oLWo5QzBYOUt6NVRvdFU0SklVUjV3bk5LYkNVaDNaN1pfUFR5Tm5wd1Z5MDk0OGhmYXd4dTl1aXJMWTluMzduejl0YWFHMUc0cy0?oc=5"
     }
   ],
   "science": {
     "featured": {
-      "tag": "nw",
-      "title": "Linking 19 small quantum computers could match one big one",
-      "summary": "IonQ researchers modelled a system of linked trapped-ion processors and estimated that 19 of them could run certain simulations as fast as a single processor of the same design. The model had 418 logical qubits and needed about 2,100 entangled pairs per second per module at 97.6% fidelity. This is a modelling study, not a working machine, so building and linking that many modules is still far off.",
+      "tag": "ec",
+      "title": "Fewer logical qubits needed to break RSA-2048, Alice & Bob estimate",
+      "summary": "Alice & Bob published research lowering the logical resources that Shor's algorithm needs to factor an RSA-2048 key, to 1,388 logical qubits in a time-efficient design. A space-efficient alternative needs about 1,200, but it takes more Toffoli gates and more runs. This is an estimate on paper, and machines with that many error-corrected logical qubits do not yet exist, but it helps security teams judge how soon to prepare.",
       "source": "The Quantum Insider",
-      "published": "2026-12-11T12:59+00:00",
-      "url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/"
+      "published": "2026-12-18T14:15+00:00",
+      "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/"
     },
     "items": [
       {
-        "tag": "ec",
-        "title": "Alice & Bob advances in France's quantum computer programme",
-        "summary": "Alice & Bob is one of three candidates moving to Phase 2 of France's PROQCIMA programme, which focuses on error correction and logical-qubit demonstrations.",
-        "source": "The Quantum Insider",
-        "published": "2026-12-11T19:30+00:00",
-        "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/"
+        "tag": "hw",
+        "title": "Moving electrons align atomic magnets in silicon",
+        "summary": "University of Rochester researchers used moving electrons to line up thousands of nuclear spins in a silicon chip, which could make qubits more reliable.",
+        "source": "Phys.org",
+        "published": "2026-12-18T14:40+00:00",
+        "url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html"
       },
       {
         "tag": "nw",
-        "title": "Quantum memory passes 90% efficiency",
-        "summary": "An integrated quantum memory has crossed the 90% efficiency benchmark, which would help quantum networks store and release information reliably.",
+        "title": "Extreme cold advance helps connect quantum computers",
+        "summary": "Chalmers researchers took a step toward linking multiple quantum computers, which will need to grow far larger than today's.",
         "source": "Phys.org",
-        "published": "2026-12-10T13:20+00:00",
-        "url": "https://phys.org/news/2026-12-quantum-memory-efficiency-benchmark.html"
-      },
-      {
-        "tag": "sec",
-        "title": "One laser runs a three-user quantum-secure network",
-        "summary": "Researchers built a three-user quantum key distribution network across 127 km of fibre without the complex stabilisation earlier systems needed.",
-        "source": "Phys.org",
-        "published": "2026-12-08T17:40+00:00",
-        "url": "https://phys.org/news/2026-12-laser-enables-user-quantum-network.html"
+        "published": "2026-12-17T22:00+00:00",
+        "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html"
       },
       {
         "tag": "sen",
-        "title": "A quantum sensor that sits on the surface",
-        "summary": "A new surface qubit sensor can get closer to what it measures, rather than being stuck inside the crystal that makes it work.",
-        "source": "Phys.org",
-        "published": "2026-12-10T22:30+00:00",
-        "url": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html"
+        "title": "Quantum spin control inside living human cells",
+        "summary": "Researchers controlled electron spins in an engineered fluorescent protein inside living human cells at room temperature, a step toward genetically encoded quantum sensors.",
+        "source": "The Quantum Insider",
+        "published": "2026-12-18T12:41+00:00",
+        "url": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature/"
+      },
+      {
+        "tag": "hw",
+        "title": "Quobly details a chip-factory route to silicon qubits",
+        "summary": "Quobly and STMicroelectronics showed a platform that puts silicon spin qubits and their control electronics on a commercial 28-nanometer process, with qubit readout and one- and two-qubit gates demonstrated.",
+        "source": "The Quantum Insider",
+        "published": "2026-12-18T09:00+00:00",
+        "url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/"
       }
     ]
   },
@@ -911,14 +911,14 @@
   },
   "sentiment": {
     "today": {
-      "science": 91,
-      "stock": -12,
+      "science": 63,
+      "stock": 63,
       "nScience": 25,
       "nStock": 30,
-      "headlineScore": 0,
-      "momentumScore": -41,
-      "reasonScience": "A steady week of progress across networking, error correction and sensing, with no setbacks.",
-      "reasonStock": "Most tracked quantum stocks fell again on Friday, led by D-Wave and IonQ, though a few smaller names rose."
+      "headlineScore": 71,
+      "momentumScore": 43,
+      "reasonScience": "A steady week of progress in silicon qubits, quantum networking and sensing, plus fresh estimates of the resources needed to break RSA-2048.",
+      "reasonStock": "Quantum stocks rebounded strongly on Friday, Dec 18, with double-digit gains for most pure plays after a rough patch."
     },
     "monthly": [
       {
@@ -950,12 +950,12 @@
       },
       {
         "month": "2026-12",
-        "science": 80,
-        "stock": -6,
-        "articlesScience": 50,
-        "articlesStock": 60,
-        "reasonScience": "December has brought steady progress in networking, error correction and sensing, and this week added linked-processor modelling and memory and network advances.",
-        "reasonStock": "After the broad sell-off on Dec 4, quantum stocks have stayed weak, and IonQ is down about 17% over the past week."
+        "science": 75,
+        "stock": 17,
+        "articlesScience": 75,
+        "articlesStock": 90,
+        "reasonScience": "December has brought steady progress in networking, error correction, sensing and silicon qubits, with no setbacks so far.",
+        "reasonStock": "A broad sell-off on Dec 4 and further falls on Dec 11 were followed by a sharp rebound on Dec 18, so the month remains volatile."
       }
     ],
     "method": {
@@ -978,14 +978,14 @@
       ],
       "expectedListing": "",
       "latestFunding": "$1.5B Series E, May 2026 ($10.5B valuation)",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "source": "https://www.nist.gov/news-events/news/2026/09/department-commerce-announces-finalization-chips-rd-award-psiquantum"
     },
     {
       "name": "EigenQ",
       "note": "Quantum-resilient security & trusted infrastructure · defense focus",
       "route": "SPAC merger",
-      "status": "EigenQ and Silicon Valley Acquisition Corp (Nasdaq: SVAQ) announced on December 4, 2026 that the SEC declared their Form S-4 effective, for a ~$3.0B pro forma combination. SVAQ's shareholder meeting is set for December 23, 2026, and the combined company is expected to list on Nasdaq as \"EIGQ\" if th…",
+      "status": "The SEC declared the Form S-4 for EigenQ's ~$3.0B combination with Silicon Valley Acquisition Corp (Nasdaq: SVAQ) effective on December 3, 2026 (announced December 4). SVAQ's shareholder meeting is set for December 23, 2026, with closing expected shortly after and a planned Nasdaq listing as \"EIGQ\"…",
       "core": [
         "sec"
       ],
@@ -996,14 +996,14 @@
       ],
       "expectedListing": "Q4 2026 (planned)",
       "latestFunding": "$45M convertible note financing, September 18, 2026",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "source": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/"
     },
     {
       "name": "Terra Quantum",
       "note": "Quantum algorithms, compute & security-as-a-service · Switzerland",
       "route": "SPAC merger",
-      "status": "Signed a definitive business combination agreement with Axiom Intelligence Acquisition Corp 1 (Nasdaq: AXIN) on May 25-26, 2026 at a $3.5 billion equity valuation, using a two-step Swiss PubCo/Cayman merger structure. PubCo and Terra Quantum still intend to file the Form F-4 registration statement.",
+      "status": "Signed a definitive business combination agreement with Axiom Intelligence Acquisition Corp 1 (Nasdaq: AXIN) on May 25-26, 2026 at a $3.5 billion equity valuation, with a planned Nasdaq listing as \"TQ\". The Form F-4 is part of the process, but I found no confirmation of its effectiveness or a closi…",
       "core": [
         "sw"
       ],
@@ -1013,8 +1013,8 @@
       ],
       "expectedListing": "H2 2026 (planned)",
       "latestFunding": "SPAC deal at $3.5B equity valuation, announced May 2026",
-      "checked": "2026-12-12",
-      "source": "https://www.sec.gov/Archives/edgar/data/0002057030/000121390026072174/ea029601702-425_axiom1.htm"
+      "checked": "2026-12-19",
+      "source": "https://thequantuminsider.com/2026/05/26/terra-quantum-and-axiom-intelligence-acquisition-corp-1-announce-definitive-business-combination-agreement-at-a-3-5-billion-equity-valuation/"
     },
     {
       "name": "SeeQC",
@@ -1027,7 +1027,7 @@
       "part": [],
       "expectedListing": "TBD (2026)",
       "latestFunding": "S-1 Amendment No. 2 filed September 11, 2026",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "source": "https://www.sec.gov/Archives/edgar/data/1779977/000121390026095141/ea0303608-8k_seeqc.htm"
     },
     {
@@ -1044,7 +1044,7 @@
       ],
       "expectedListing": "TBD (2026, pending Nasdaq approval)",
       "latestFunding": "Reg A+ offering, up to $24M, Amendment No. 2 filed Septembe…",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "source": "https://www.sec.gov/Archives/edgar/data/0002145466/000121390026102289/ea0305892-1aa2_naoris.htm"
     },
     {
@@ -1058,7 +1058,7 @@
       "part": [],
       "expectedListing": "TBD (2026, pending CSRC/STAR Market app…",
       "latestFunding": "Series C, April 2026 (~7B yuan / $1.04B valuation)",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "source": "https://thequantuminsider.com/2026/08/07/turingq-joins-chinas-ipo-pipeline-as-quantum-firms-push-toward-commercialization/"
     },
     {
@@ -1072,14 +1072,14 @@
       "part": [],
       "expectedListing": "H1 2027 (planned)",
       "latestFunding": "SPAC deal at $80M pre-money valuation",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "source": "https://thequantuminsider.com/2026/10/07/kqc-quantum-nasdaq-charlton-aria-merger/"
     },
     {
       "name": "Quantisimo",
       "note": "Post-quantum security & quantum tech · WISeKey/SEALSQ affiliate",
       "route": "SPAC merger",
-      "status": "Quantisimo signed a definitive business combination agreement with SPAC GigCapital8 Corp. (October 2026, per one report) at a ~$666.1M pro forma equity value. It plans to list on the Nasdaq Capital Market as \"QSMO\"; closing is pending.",
+      "status": "Quantisimo signed a definitive business combination agreement with SPAC GigCapital8 Corp. at a ~$666.1M pro forma equity value. It plans to list on the Nasdaq Capital Market as \"QSMO\"; closing is pending and reportedly expected in Q1 2027.",
       "core": [
         "sec"
       ],
@@ -1088,9 +1088,9 @@
         "sen",
         "nw"
       ],
-      "expectedListing": "TBD",
+      "expectedListing": "Q1 2027 (reported)",
       "latestFunding": "SPAC deal at ~$666.1M pro forma equity value",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "source": "https://dealroom.co/news/163503-quantisimo-to-go-public-via-spac-at-666m-valuation/"
     }
   ],

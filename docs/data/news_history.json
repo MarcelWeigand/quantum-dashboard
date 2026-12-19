@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "marketNews": [
-      {
-        "source": "GuruFocus",
-        "ticker": "IONQ",
-        "title": "Is It Too Late to Buy IonQ Inc (IONQ) After 6.5% Rally? GF Value Says Undervalued - GuruFocus"
-      },
-      {
-        "source": "StockStory",
-        "ticker": "IONQ",
-        "title": "IonQ (IONQ) Q3 earnings: what to expect - StockStory"
-      },
-      {
-        "source": "GuruFocus",
-        "ticker": "RGTI",
-        "title": "A Look at Rigetti Computing Inc (RGTI) After 3.9% Gain -- GF Value $9.48 vs Price $11.09 - GuruFocus"
-      },
-      {
-        "source": "FinancialContent",
-        "ticker": "QBTS",
-        "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against D-Wave Quantum Inc. and Certain Officers – QBTS - FinancialContent"
-      },
-      {
-        "source": "Yahoo Finance",
-        "ticker": "QTUM",
-        "title": "Quantum Stocks Tumble as Wall Street Bank Slashes Price Targets by Up to 32% - Yahoo Finance"
-      }
-    ]
-  },
-  {
     "date": "2026-11-05",
     "marketNews": [
       {
@@ -416,6 +386,36 @@
         "source": "TIKR.com",
         "ticker": "RGTI",
         "title": "Rigetti Needs About $9 Million in Three Weeks. One Indian Customer Decides Its 2026 - TIKR.com"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "marketNews": [
+      {
+        "source": "Barron's",
+        "ticker": "QTUM",
+        "title": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch - Barron's"
+      },
+      {
+        "source": "D‑Wave Quantum",
+        "ticker": "QBTS",
+        "title": "AT&T Signs Agreement to Expand Use of D-Wave's Quantum Computing Technology Across Network Operations - D‑Wave Quantum"
+      },
+      {
+        "source": "Crypto Briefing",
+        "ticker": "IONQ",
+        "title": "IonQ stock jumps about 11% after JPMorgan sets post-quantum encryption target - Crypto Briefing"
+      },
+      {
+        "source": "Benzinga",
+        "ticker": "RGTI",
+        "title": "Rigetti Stock Rallies From Multi-Year Low As Quantum Computing Stocks Jump - Benzinga"
+      },
+      {
+        "source": "Yahoo Finance",
+        "ticker": "QNT",
+        "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech - Yahoo Finance"
       }
     ]
   }
