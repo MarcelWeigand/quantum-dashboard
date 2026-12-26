@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "marketNews": [
-      {
-        "source": "Quantum Computing Report",
-        "ticker": "IONQ",
-        "title": "IonQ Completes $1.15B Acquisition of Elisity to Integrate Zero Trust with Quantum Security - Quantum Computing Report"
-      },
-      {
-        "source": "IonQ",
-        "ticker": "IONQ",
-        "title": "IonQ & QuantumCT Partner to Expand Quantum Computing in CT - IonQ"
-      },
-      {
-        "source": "Startup Fortune",
-        "ticker": "XNDU",
-        "title": "Xanadu's US listing news triggered a selloff across quantum computing stocks - Startup Fortune"
-      },
-      {
-        "source": "The Motley Fool",
-        "ticker": "QBTS",
-        "title": "Why D-Wave Quantum Stock Led a Quantum Computing Crash in October - The Motley Fool"
-      },
-      {
-        "source": "Yahoo Finance",
-        "ticker": "RGTI",
-        "title": "Why Rigetti Computing Slipped 23.4% Last Month - Yahoo Finance"
-      }
-    ]
-  },
-  {
     "date": "2026-11-06",
     "marketNews": [
       {
@@ -418,5 +388,9 @@
         "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech - Yahoo Finance"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "marketNews": []
   }
 ]

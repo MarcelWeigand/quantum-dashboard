@@ -13,14 +13,14 @@
     ],
     "expectedListing": "",
     "latestFunding": "$1.5B Series E, May 2026 ($10.5B valuation)",
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "source": "https://www.nist.gov/news-events/news/2026/09/department-commerce-announces-finalization-chips-rd-award-psiquantum"
   },
   {
     "name": "EigenQ",
     "note": "Quantum-resilient security & trusted infrastructure · defense focus",
     "route": "SPAC merger",
-    "status": "The SEC declared the Form S-4 for EigenQ's ~$3.0B combination with Silicon Valley Acquisition Corp (Nasdaq: SVAQ) effective on December 3, 2026 (announced December 4). SVAQ's shareholder meeting is set for December 23, 2026, with closing expected shortly after and a planned Nasdaq listing as \"EIGQ\"…",
+    "status": "SVAQ shareholders approved the merger on December 23, 2026, and closing is expected before year-end, subject to Nasdaq listing approval and other conditions. The combined company plans to trade on Nasdaq as \"EIGQ\".",
     "core": [
       "sec"
     ],
@@ -29,16 +29,16 @@
       "sen",
       "nw"
     ],
-    "expectedListing": "Q4 2026 (planned)",
+    "expectedListing": "Before end of 2026 (expected)",
     "latestFunding": "$45M convertible note financing, September 18, 2026",
-    "checked": "2026-12-19",
-    "source": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/"
+    "checked": "2026-12-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/0002085659/000121390026132594/ea031642701ex99-1.htm"
   },
   {
     "name": "Terra Quantum",
     "note": "Quantum algorithms, compute & security-as-a-service · Switzerland",
     "route": "SPAC merger",
-    "status": "Signed a definitive business combination agreement with Axiom Intelligence Acquisition Corp 1 (Nasdaq: AXIN) on May 25-26, 2026 at a $3.5 billion equity valuation, with a planned Nasdaq listing as \"TQ\". The Form F-4 is part of the process, but I found no confirmation of its effectiveness or a closi…",
+    "status": "Terra Quantum and Axiom Intelligence (Nasdaq: AXIN) announced on December 15, 2026 that they had confidentially submitted a draft Form F-4 and amended their $3.5B merger agreement to add dual-class shares. Closing is expected in early 2027, subject to approvals.",
     "core": [
       "sw"
     ],
@@ -46,10 +46,10 @@
       "sec",
       "hw"
     ],
-    "expectedListing": "H2 2026 (planned)",
+    "expectedListing": "Early 2027 (expected)",
     "latestFunding": "SPAC deal at $3.5B equity valuation, announced May 2026",
-    "checked": "2026-12-19",
-    "source": "https://thequantuminsider.com/2026/05/26/terra-quantum-and-axiom-intelligence-acquisition-corp-1-announce-definitive-business-combination-agreement-at-a-3-5-billion-equity-valuation/"
+    "checked": "2026-12-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/0002057030/000121390026129877/ea031542101ex99-1.htm"
   },
   {
     "name": "SeeQC",
@@ -62,7 +62,7 @@
     "part": [],
     "expectedListing": "TBD (2026)",
     "latestFunding": "S-1 Amendment No. 2 filed September 11, 2026",
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "source": "https://www.sec.gov/Archives/edgar/data/1779977/000121390026095141/ea0303608-8k_seeqc.htm"
   },
   {
@@ -79,7 +79,7 @@
     ],
     "expectedListing": "TBD (2026, pending Nasdaq approval)",
     "latestFunding": "Reg A+ offering, up to $24M, Amendment No. 2 filed Septembe…",
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "source": "https://www.sec.gov/Archives/edgar/data/0002145466/000121390026102289/ea0305892-1aa2_naoris.htm"
   },
   {
@@ -93,7 +93,7 @@
     "part": [],
     "expectedListing": "TBD (2026, pending CSRC/STAR Market app…",
     "latestFunding": "Series C, April 2026 (~7B yuan / $1.04B valuation)",
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "source": "https://thequantuminsider.com/2026/08/07/turingq-joins-chinas-ipo-pipeline-as-quantum-firms-push-toward-commercialization/"
   },
   {
@@ -107,7 +107,7 @@
     "part": [],
     "expectedListing": "H1 2027 (planned)",
     "latestFunding": "SPAC deal at $80M pre-money valuation",
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "source": "https://thequantuminsider.com/2026/10/07/kqc-quantum-nasdaq-charlton-aria-merger/"
   },
   {
@@ -125,7 +125,37 @@
     ],
     "expectedListing": "Q1 2027 (reported)",
     "latestFunding": "SPAC deal at ~$666.1M pro forma equity value",
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "source": "https://dealroom.co/news/163503-quantisimo-to-go-public-via-spac-at-666m-valuation/"
+  },
+  {
+    "name": "Origin Quantum",
+    "note": "Superconducting quantum computers · China (Hefei) · pursuing STAR Market listing",
+    "route": "IPO planned",
+    "status": "Origin Quantum entered STAR Market IPO tutoring in September 2025 and was reported still in tutoring in December 2026. I found no report of a formal exchange application.",
+    "core": [
+      "hw"
+    ],
+    "part": [
+      "sw"
+    ],
+    "expectedListing": "TBD",
+    "latestFunding": "Nearly 3B yuan pre-IPO round, 2026 (21B yuan pre-money)",
+    "checked": "2026-12-26",
+    "source": "https://m.21jingji.com/article/20261201/herald/a2445dcef1f37d6984f0a7122f8e87a3.html"
+  },
+  {
+    "name": "Boson Quantum",
+    "note": "Photonic quantum computing (coherent Ising machines) · China (Beijing)",
+    "route": "IPO planned",
+    "status": "Boson (Bose) Quantum began A-share IPO tutoring with the CSRC's Beijing bureau on July 6, 2026 and was reported still in tutoring in December 2026.",
+    "core": [
+      "hw"
+    ],
+    "part": [],
+    "expectedListing": "TBD",
+    "latestFunding": "Pre-IPO round of several hundred million yuan, July 2026",
+    "checked": "2026-12-26",
+    "source": "https://eu.36kr.com/en/p/3894146834234631"
   }
 ]

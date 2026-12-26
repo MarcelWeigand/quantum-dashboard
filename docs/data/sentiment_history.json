@@ -569,6 +569,16 @@
       "momentumScore": 43,
       "reasonScience": "A steady week of progress in silicon qubits, quantum networking and sensing, plus fresh estimates of the resources needed to break RSA-2048.",
       "reasonStock": "Quantum stocks rebounded strongly on Friday, Dec 18, with double-digit gains for most pure plays after a rough patch."
+    },
+    "2026-12-26": {
+      "science": 62,
+      "stock": null,
+      "nScience": 25,
+      "nStock": 0,
+      "headlineScore": null,
+      "momentumScore": -5,
+      "reasonScience": "A positive week, led by progress in quantum networking and diamond materials, alongside new research funding in Canada and Finland.",
+      "reasonStock": "No signal either way: every tracked ticker showed a 0.0% one-day change for Dec 25, when markets were closed for the holiday."
     }
   },
   "monthReasons": {
@@ -585,8 +595,8 @@
       "stock": "November has been volatile: early sell-offs, a rally on IonQ's results, weakness after Rigetti and D-Wave earnings and a sharp drop last week, followed by a broad bounce on Friday."
     },
     "2026-12": {
-      "science": "December has brought steady progress in networking, error correction, sensing and silicon qubits, with no setbacks so far.",
-      "stock": "A broad sell-off on Dec 4 and further falls on Dec 11 were followed by a sharp rebound on Dec 18, so the month remains volatile."
+      "science": "December has brought steady progress so far, especially in quantum networking, sensing, silicon qubits and error correction, plus fresh estimates of what it would take to break RSA-2048.",
+      "stock": "A volatile month so far, with a broad sell-off on Dec 4, further falls for most stocks around Dec 12 and a strong rebound on Dec 18, while the latest data shows no one-day change."
     }
   }
 }
