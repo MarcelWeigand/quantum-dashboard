@@ -579,6 +579,16 @@
       "momentumScore": -5,
       "reasonScience": "A positive week, led by progress in quantum networking and diamond materials, alongside new research funding in Canada and Finland.",
       "reasonStock": "No signal either way: every tracked ticker showed a 0.0% one-day change for Dec 25, when markets were closed for the holiday."
+    },
+    "2027-01-02": {
+      "science": 80,
+      "stock": 13,
+      "nScience": 25,
+      "nStock": 30,
+      "headlineScore": 16,
+      "momentumScore": 6,
+      "reasonScience": "The science mood is upbeat, with progress on error correction and quantum networks, tempered by the distance still to go and new pressure to upgrade encryption.",
+      "reasonStock": "The stock mood is cautious: most tracked names fell on December 31, even as some analyst views and company news were positive."
     }
   },
   "monthReasons": {
@@ -597,6 +607,10 @@
     "2026-12": {
       "science": "December has brought steady progress so far, especially in quantum networking, sensing, silicon qubits and error correction, plus fresh estimates of what it would take to break RSA-2048.",
       "stock": "A volatile month so far, with a broad sell-off on Dec 4, further falls for most stocks around Dec 12 and a strong rebound on Dec 18, while the latest data shows no one-day change."
+    },
+    "2027-01": {
+      "science": "January has opened on a constructive note for science, with this first update showing advances in error correction and networking, mostly published in late December.",
+      "stock": "January's first update shows a wary stock picture, carried over from the December 31 declines, with mixed commentary since."
     }
   }
 }

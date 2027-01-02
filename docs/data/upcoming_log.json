@@ -456,5 +456,15 @@
       "Added Origin Quantum: in STAR Market IPO tutoring (a pre-filing stage, not a formal application)",
       "Added Boson Quantum: in A-share IPO tutoring since July 2026 (a pre-filing stage, not a formal application)"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "changes": [
+      "Updated EigenQ: merger completed December 28, 2026; now Newly listed on Nasdaq as EIGQ (trading from December 29).",
+      "Updated SeeQC: noted the November 6, 2026 S-1 amendment, replaced the stale September funding line and set expected listing to TBD.",
+      "Updated Naoris Quantum Protocol: added the September 24 qualification and December 23 offering circular, with that circular as the source.",
+      "Tidied expected listing for PsiQuantum (blank to TBD) and TuringQ (removed stale, cut-off 2026 text).",
+      "No new quantum-computing company announcing or filing to go public was found; this rests on web searches, not a complete review of SEC or China regulator filings."
+    ]
   }
 ]

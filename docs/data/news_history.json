@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "marketNews": [
-      {
-        "source": "The Motley Fool",
-        "ticker": "IONQ",
-        "title": "Why IonQ Stock Just Fell 10.5% Today - The Motley Fool"
-      },
-      {
-        "source": "The Quantum Insider",
-        "ticker": "IONQ",
-        "title": "IonQ Raises Revenue Forecast as Quarterly Sales Climb to $173.8 Million - The Quantum Insider"
-      },
-      {
-        "source": "Yahoo Finance",
-        "ticker": "IONQ",
-        "title": "Wedbush Just Slashed Its Price Target on IONQ Stock. Here's Why. - Yahoo Finance"
-      },
-      {
-        "source": "XTB.com",
-        "ticker": "IONQ",
-        "title": "Quantum Computers are becoming a scarce commodity. IonQ has sold out its entire 2027 capacity - XTB.com"
-      },
-      {
-        "source": "Yahoo Finance",
-        "ticker": "RGTI",
-        "title": "Rigetti Q3 Earnings: Will Commercial Progress Translate Into Growth? - Yahoo Finance"
-      }
-    ]
-  },
-  {
     "date": "2026-11-07",
     "marketNews": [
       {
@@ -392,5 +362,35 @@
   {
     "date": "2026-12-26",
     "marketNews": []
+  },
+  {
+    "date": "2027-01-02",
+    "marketNews": [
+      {
+        "source": "24/7 Wall St.",
+        "ticker": "IONQ",
+        "title": "IonQ Is Down 4% Today but Up 24% in a Month Ahead of Its S&P MidCap Index Addition. What Will It Take to Get IONQ Stock Back to $40? - 24/7 Wall St."
+      },
+      {
+        "source": "Nasdaq",
+        "ticker": "RGTI",
+        "title": "Rigetti Completes Delivery of 108-Qubit Quantum System in India - Nasdaq"
+      },
+      {
+        "source": "24/7 Wall St.",
+        "ticker": "QBTS",
+        "title": "D-Wave Quantum Is Down 5% Today and 68% in 2026 as Quantum Stocks Cool. What Will It Take to Get QBTS Stock Back to $10? - 24/7 Wall St."
+      },
+      {
+        "source": "Stocktwits",
+        "ticker": "IONQ",
+        "title": "IONQ Stock Is A Buy, BofA Says: Why The Bank Sees Quantum Computing Growth Ahead - Stocktwits"
+      },
+      {
+        "source": "The National Law Review",
+        "ticker": "QBTS",
+        "title": "QBTS Investors Have Opportunity to Lead D-Wave Quantum Inc. Class - The National Law Review"
+      }
+    ]
   }
 ]

@@ -11,16 +11,16 @@
       "ec",
       "en"
     ],
-    "expectedListing": "",
+    "expectedListing": "TBD",
     "latestFunding": "$1.5B Series E, May 2026 ($10.5B valuation)",
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "source": "https://www.nist.gov/news-events/news/2026/09/department-commerce-announces-finalization-chips-rd-award-psiquantum"
   },
   {
     "name": "EigenQ",
     "note": "Quantum-resilient security & trusted infrastructure · defense focus",
-    "route": "SPAC merger",
-    "status": "SVAQ shareholders approved the merger on December 23, 2026, and closing is expected before year-end, subject to Nasdaq listing approval and other conditions. The combined company plans to trade on Nasdaq as \"EIGQ\".",
+    "route": "Newly listed",
+    "status": "EigenQ completed its merger with Silicon Valley Acquisition Corp. on December 28, 2026. The combined company, EigenQ Holdings, began trading on Nasdaq as \"EIGQ\" on December 29, 2026.",
     "core": [
       "sec"
     ],
@@ -29,10 +29,11 @@
       "sen",
       "nw"
     ],
-    "expectedListing": "Before end of 2026 (expected)",
+    "expectedListing": "Listed December 29, 2026",
     "latestFunding": "$45M convertible note financing, September 18, 2026",
-    "checked": "2026-12-26",
-    "source": "https://www.sec.gov/Archives/edgar/data/0002085659/000121390026132594/ea031642701ex99-1.htm"
+    "checked": "2027-01-02",
+    "source": "https://www.sec.gov/Archives/edgar/data/0002085659/000121390026133246/ea031675701ex99-1.htm",
+    "ticker": "EIGQ"
   },
   {
     "name": "Terra Quantum",
@@ -48,28 +49,28 @@
     ],
     "expectedListing": "Early 2027 (expected)",
     "latestFunding": "SPAC deal at $3.5B equity valuation, announced May 2026",
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "source": "https://www.sec.gov/Archives/edgar/data/0002057030/000121390026129877/ea031542101ex99-1.htm"
   },
   {
     "name": "SeeQC",
     "note": "Superconducting digital quantum control chips & foundry · US/UK/Italy",
     "route": "IPO planned",
-    "status": "SeeQC and Allegro Merger Corp mutually terminated their SPAC merger via a Settlement, Termination and Release Agreement effective August 25, 2026 (SeeQC owes Allegro up to $2M expenses plus $6M in stock if a trigger transaction closes). SeeQC continues pursuing its own Form S-1 IPO on Nasdaq.",
+    "status": "SeeQC and Allegro Merger Corp terminated their SPAC merger effective August 25, 2026. SeeQC is pursuing its own Nasdaq IPO and filed a further Form S-1 amendment on November 6, 2026.",
     "core": [
       "hw"
     ],
     "part": [],
-    "expectedListing": "TBD (2026)",
-    "latestFunding": "S-1 Amendment No. 2 filed September 11, 2026",
-    "checked": "2026-12-26",
+    "expectedListing": "TBD",
+    "latestFunding": "unknown (IPO pending; S-1 amended November 6, 2026)",
+    "checked": "2027-01-02",
     "source": "https://www.sec.gov/Archives/edgar/data/1779977/000121390026095141/ea0303608-8k_seeqc.htm"
   },
   {
     "name": "Naoris Quantum Protocol",
     "note": "Post-quantum blockchain security & decentralized trust infrastructure",
     "route": "IPO planned",
-    "status": "Continues its Form 1-A Reg A+ offering (Amendment No. 2 filed September 22, 2026) to sell up to 6,000,000 Class A shares at $4.00 (max $24M, min $15M to close), applying to list on the Nasdaq Capital Market as \"QDY\". The offering will not close unless Nasdaq listing approval is secured.",
+    "status": "Its Reg A+ offering was qualified on September 24, 2026, and a December 23 offering circular offers up to 6,000,000 Class A shares at $4.00 (max $24M, min $15M). It has applied to list on Nasdaq as \"QDY\" and will not close without listing approval.",
     "core": [
       "sec"
     ],
@@ -77,10 +78,10 @@
       "sw",
       "nw"
     ],
-    "expectedListing": "TBD (2026, pending Nasdaq approval)",
-    "latestFunding": "Reg A+ offering, up to $24M, Amendment No. 2 filed Septembe…",
-    "checked": "2026-12-26",
-    "source": "https://www.sec.gov/Archives/edgar/data/0002145466/000121390026102289/ea0305892-1aa2_naoris.htm"
+    "expectedListing": "TBD (pending Nasdaq approval)",
+    "latestFunding": "Reg A+ offering of up to $24M, qualified September 24, 2026",
+    "checked": "2027-01-02",
+    "source": "https://www.sec.gov/Archives/edgar/data/2145466/000121390026132527/ea0316244-253g2_naoris.htm"
   },
   {
     "name": "TuringQ",
@@ -91,9 +92,9 @@
       "hw"
     ],
     "part": [],
-    "expectedListing": "TBD (2026, pending CSRC/STAR Market app…",
+    "expectedListing": "TBD",
     "latestFunding": "Series C, April 2026 (~7B yuan / $1.04B valuation)",
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "source": "https://thequantuminsider.com/2026/08/07/turingq-joins-chinas-ipo-pipeline-as-quantum-firms-push-toward-commercialization/"
   },
   {
@@ -107,7 +108,7 @@
     "part": [],
     "expectedListing": "H1 2027 (planned)",
     "latestFunding": "SPAC deal at $80M pre-money valuation",
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "source": "https://thequantuminsider.com/2026/10/07/kqc-quantum-nasdaq-charlton-aria-merger/"
   },
   {
@@ -125,7 +126,7 @@
     ],
     "expectedListing": "Q1 2027 (reported)",
     "latestFunding": "SPAC deal at ~$666.1M pro forma equity value",
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "source": "https://dealroom.co/news/163503-quantisimo-to-go-public-via-spac-at-666m-valuation/"
   },
   {
@@ -141,7 +142,7 @@
     ],
     "expectedListing": "TBD",
     "latestFunding": "Nearly 3B yuan pre-IPO round, 2026 (21B yuan pre-money)",
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "source": "https://m.21jingji.com/article/20261201/herald/a2445dcef1f37d6984f0a7122f8e87a3.html"
   },
   {
@@ -155,7 +156,7 @@
     "part": [],
     "expectedListing": "TBD",
     "latestFunding": "Pre-IPO round of several hundred million yuan, July 2026",
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "source": "https://eu.36kr.com/en/p/3894146834234631"
   }
 ]
